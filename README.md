@@ -12,6 +12,7 @@ SmartRoutine-Studio/
 ├── README.md               # Documentation & setup guide
 ├── siti-web-pavia/, prenotazioni-online/, automazioni-ia/ # Service landing pages (header/footer copied from index.html)
 ├── sitemap.xml, robots.txt # SEO files
+├── googlebd27586b52e1dbe7.html # Google Search Console ownership file, do not delete
 ├── assets/
 │   ├── logo.svg            # Logo
 │   ├── favicon.svg         # Favicon

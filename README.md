@@ -10,7 +10,7 @@ SmartRoutine-Studio/
 ├── mockup.html             # Placeholder for the future mockup generator
 ├── apps-script/            # Google Apps Script: Sheet log + HTML notification email
 ├── README.md               # Documentation & setup guide
-├── chatbot-ia/, prenotazioni-online/, siti-web-pavia/, automazioni-ia/, demo/, come-lavoriamo/, chi-siamo/, contatti/ # Pages (generated from one template; header, menu and footer are identical)
+├── servizi/, faq/, chatbot-ia/, prenotazioni-online/, siti-web-pavia/, automazioni-ia/, demo/, come-lavoriamo/, chi-siamo/, contatti/ # Pages (generated from one template; header, menu and footer are identical)
 ├── sitemap.xml, robots.txt # SEO files
 ├── googlebd27586b52e1dbe7.html # Google Search Console ownership file, do not delete
 ├── assets/

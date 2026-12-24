@@ -90,24 +90,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }, 1500);
   });
 
-  // Full-screen menu
-  const toggle = document.getElementById("menuToggle");
-  const overlay = document.getElementById("menuOverlay");
-  const closeBtn = document.getElementById("menuClose");
-  if (toggle && overlay) {
-    const open = (state) => {
-      overlay.classList.toggle("open", state);
-      overlay.setAttribute("aria-hidden", String(!state));
-      toggle.setAttribute("aria-expanded", String(state));
-      document.body.style.overflow = state ? "hidden" : "";
-      if (state && closeBtn) closeBtn.focus(); else if (!state) toggle.focus();
-    };
-    toggle.addEventListener("click", () => open(true));
-    if (closeBtn) closeBtn.addEventListener("click", () => open(false));
-    overlay.addEventListener("click", e => { if (e.target.closest("a")) open(false); });
-    document.addEventListener("keydown", e => { if (e.key === "Escape" && overlay.classList.contains("open")) open(false); });
-  }
-
   // Contact form
   if (typeof window.initContactFormLogic === "function") window.initContactFormLogic();
 

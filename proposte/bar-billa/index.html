@@ -1,0 +1,83 @@
+<!doctype html><html lang="it"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Bar Billà, Pavia | Demo</title><meta name="description" content="Demo di sito per Bar Billà, viale Brambilla 70/c, Pavia.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--sun:#FFC93C;--blue:#1C3FC4;--milk:#fff;--brown:#54260F;--pink:#FFB3BE;--k-bg:#1C3FC4;--k-fg:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:1.0625rem/1.55 "Nunito Sans",sans-serif;color:var(--brown);background:var(--sun)}
+h1,h2,h3{font-family:"Bagel Fat One",sans-serif;font-weight:400;line-height:1;margin:0;color:var(--blue)}
+.w{padding-inline:clamp(1rem,5vw,5rem)}
+header{display:flex;justify-content:space-between;align-items:center;padding-block:1.25rem;gap:1rem}
+.logo{font:400 1.75rem/1 "Bagel Fat One";color:var(--blue);text-decoration:none}
+.tel{background:var(--blue);color:#fff;font-weight:700;text-decoration:none;border-radius:99px;padding:.7rem 1.25rem}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(1.5rem,4vw,4rem);align-items:center;padding-block:clamp(1rem,3vw,3rem) 5rem}
+h1{font-size:clamp(3rem,7.2vw,6.75rem);letter-spacing:-.01em}
+.hero p{font-size:1.2rem;max-width:32ch;margin:1.5rem 0 0}
+.counter{background:var(--milk);border-radius:36px;padding:clamp(1rem,2.5vw,2rem)}
+.tray{position:relative;background:#D5DCF7;border:10px solid var(--blue);border-radius:120px;height:clamp(200px,24vw,300px);display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:0 .2rem;padding:1rem 2.5rem;overflow:hidden}
+.tray svg{width:clamp(52px,6.4vw,86px);height:clamp(48px,5.8vw,78px);animation:drop .38s cubic-bezier(.3,1.5,.5,1)}
+@keyframes drop{from{transform:translateY(-120px) rotate(-30deg)}}
+.tray p{margin:0;font-size:1.05rem;color:var(--blue);font-weight:700;text-align:center;max-width:22ch}
+.picks{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:1.25rem 0}
+.picks button{font:700 1rem/1.15 "Nunito Sans";color:var(--brown);background:#FFF1C7;border:0;border-radius:18px;padding:.6rem .4rem .75rem;cursor:pointer;display:grid;justify-items:center;gap:.15rem;transition:background .15s}
+.picks button:hover{background:var(--pink)}.picks svg{width:54px;height:48px}
+.order{display:flex;gap:.75rem;flex-wrap:wrap;align-items:end}
+label{font-weight:700;display:grid;gap:.25rem}select{font:inherit;padding:.65rem .8rem;border:2px solid var(--blue);border-radius:12px;background:#fff;color:var(--brown);min-height:48px}
+.go{font:700 1.05rem "Nunito Sans";background:var(--blue);color:#fff;border:0;border-radius:12px;padding:.8rem 1.4rem;cursor:pointer;min-height:48px;flex:1 1 11rem}
+.clear{font:inherit;background:none;border:0;color:var(--blue);text-decoration:underline;cursor:pointer;min-height:44px}
+.day{background:var(--blue);color:#fff;padding-block:clamp(3.5rem,8vw,7rem)}
+.day h2{color:var(--sun);font-size:clamp(2.2rem,5vw,4.25rem);max-width:14ch}
+.moments{display:grid;grid-template-columns:repeat(3,1fr);margin-top:3rem;gap:clamp(1.5rem,3vw,3rem)}
+.moments h3{color:#fff;font-size:1.9rem;margin:1rem 0 .5rem}.moments p{margin:0;max-width:32ch}.moments svg{width:100%;height:150px}
+.where{background:var(--pink);display:grid;grid-template-columns:1fr 1fr;gap:3rem;padding-block:clamp(3.5rem,8vw,7rem)}
+.where h2{font-size:clamp(2.2rem,5vw,4.25rem)}dl{margin:0;display:grid;gap:1.25rem;font-size:1.15rem}dt{font-weight:700;color:var(--blue)}dd{margin:0}.where a{color:var(--blue);font-weight:700}
+@media(max-width:860px){.hero,.where{grid-template-columns:1fr}.moments{grid-template-columns:1fr}.moments svg{height:120px;width:180px}.tray{border-radius:70px;padding:1rem}}
+</style></head><body><aside class="k-strip" aria-label="Informazioni sulla demo"><span>Demo gratuita preparata per Bar Billà. Non è il sito ufficiale.</span><a href="https://smartroutinestudio.github.io/">Realizzata da SmartRoutine Studio</a></aside>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="brioche" viewBox="0 0 90 80"><path d="M8 58C6 30 24 10 46 10s40 20 36 48c-1 8-12 10-15 2-4-12-12-17-21-17s-18 5-22 17c-3 8-15 6-16-2z" fill="#E08A2B"/><path d="M27 18l10 26M46 10v33M64 18L55 44M13 36l15 14M79 36L64 50" stroke="#A9560F" stroke-width="4" stroke-linecap="round" fill="none"/></symbol>
+<symbol id="mignon" viewBox="0 0 90 80"><g transform="translate(17 18) scale(.62)"><path d="M8 58C6 30 24 10 46 10s40 20 36 48c-1 8-12 10-15 2-4-12-12-17-21-17s-18 5-22 17c-3 8-15 6-16-2z" fill="#F0A640"/><path d="M27 18l10 26M46 10v33M64 18L55 44" stroke="#B9661A" stroke-width="5" stroke-linecap="round"/></g></symbol>
+<symbol id="focaccia" viewBox="0 0 90 80"><rect x="8" y="18" width="74" height="46" rx="14" fill="#F2C063"/><rect x="8" y="50" width="74" height="16" rx="8" fill="#C97F2A"/><g fill="#D99A3C"><circle cx="24" cy="32" r="5"/><circle cx="44" cy="40" r="5"/><circle cx="64" cy="31" r="5"/></g><g stroke="#4E7A3A" stroke-width="3" stroke-linecap="round"><path d="M32 27l6 4M54 29l5-4M70 42l4 4"/></g></symbol>
+<symbol id="pizza" viewBox="0 0 90 80"><path d="M10 22Q45 4 80 22L47 74q-3 4-6 0z" fill="#FFD267"/><path d="M8 24Q45 3 82 24" stroke="#C97F2A" stroke-width="11" stroke-linecap="round" fill="none"/><circle cx="36" cy="36" r="7" fill="#D93A2B"/><circle cx="55" cy="38" r="6" fill="#D93A2B"/><circle cx="45" cy="55" r="6" fill="#D93A2B"/></symbol>
+<symbol id="biscotto" viewBox="0 0 90 80"><circle cx="45" cy="41" r="29" fill="#D9964A"/><g fill="#54260F"><circle cx="35" cy="32" r="5"/><circle cx="55" cy="29" r="4"/><circle cx="58" cy="48" r="5"/><circle cx="38" cy="53" r="4"/></g></symbol>
+<symbol id="panino" viewBox="0 0 90 80"><path d="M10 38C10 18 26 12 45 12s35 6 35 26z" fill="#E09A3E"/><path d="M8 42q9 8 18 0t19 0 19 0 18 0v6H8z" fill="#6FA54A"/><rect x="10" y="46" width="70" height="8" fill="#E8697A"/><path d="M10 54h70c0 12-6 16-14 16H24c-8 0-14-4-14-16z" fill="#C97F2A"/></symbol>
+</defs></svg>
+<header class="w"><a class="logo" href="#top">Bar Billà</a><a class="tel" href="tel:+390382525440">0382 525440</a></header>
+<main id="top"><section class="hero w"><div><h1>Domattina la brioche è già tua.</h1><p>Riempi il vassoio stasera, passa a ritirarlo domani in viale Brambilla.</p></div>
+<div class="counter"><div class="tray" id="tray" aria-live="polite"></div><div class="picks" id="picks"></div>
+<div class="order"><label for="t">Passo alle<select id="t"><option>7:00</option><option selected>7:30</option><option>8:00</option><option>8:30</option><option>9:00</option><option>10:00</option></select></label><button class="go" id="go">Prenota il vassoio</button><button class="clear" id="clear">Svuota</button></div></div></section>
+<section class="day"><div class="w"><h2>C’è sempre un buon momento per fermarsi.</h2><div class="moments">
+<div><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M40 50h100v40a40 40 0 0 1-40 40H80a40 40 0 0 1-40-40z" fill="#fff"/><path d="M140 62h14a18 18 0 0 1 0 36h-16" stroke="#fff" stroke-width="11" fill="none"/><ellipse cx="90" cy="51" rx="50" ry="10" fill="#8B4A1F"/><ellipse cx="90" cy="51" rx="26" ry="5" fill="#FFE9C2"/></svg><h3>Colazione</h3><p>Cappuccino e brioche, normali o piccole, dal banco del mattino.</p></div>
+<div><svg viewBox="0 0 200 150" aria-hidden="true"><use href="#panino" x="20" y="5" width="160" height="142"/></svg><h3>Pausa</h3><p>Per chi preferisce il salato: focacce, pizze e panini.</p></div>
+<div><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M50 20h100l-12 100a12 12 0 0 1-12 10H74a12 12 0 0 1-12-10z" fill="#ffffff55"/><path d="M55 58h90l-8 62a10 10 0 0 1-10 9H73a10 10 0 0 1-10-9z" fill="#FF7A3D"/><rect x="74" y="66" width="24" height="24" rx="4" fill="#ffffff88" transform="rotate(-12 86 78)"/><circle cx="146" cy="26" r="20" fill="#FFC93C"/><path d="M118 6L96 128" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg><h3>Aperitivo</h3><p>Un bicchiere, due chiacchiere e qualcosa da sgranocchiare.</p></div></div></div></section>
+<section class="where w"><h2>Ci trovi in viale Brambilla.</h2><dl><div><dt>Indirizzo</dt><dd>Viale Brambilla 70/c, Pavia<br><a href="https://www.google.com/maps/search/?api=1&query=Bar+Bill%C3%A0+Viale+Brambilla+70+Pavia" rel="noopener">Apri le indicazioni</a></dd></div><div><dt>Telefono</dt><dd><a href="tel:+390382525440">0382 525440</a></dd></div><div><dt>Orari</dt><dd>Da inserire insieme a voi</dd></div><div><dt>Su Google</dt><dd>4,4 su 5, con 520 recensioni (dicembre 2026)</dd></div></dl></section></main>
+<style>
+.k-strip{position:relative;z-index:50;background:var(--k-bg,#222);color:var(--k-fg,#fff);font-size:.875rem;line-height:1.4;padding:.6rem clamp(1rem,4vw,3rem);display:flex;gap:.25rem 1.25rem;flex-wrap:wrap;justify-content:space-between}
+.k-strip a{color:inherit;text-underline-offset:3px}
+dialog.k{border:0;padding:0;border-radius:14px;max-width:min(30rem,calc(100vw - 2rem));color:#1b1b1f;background:#fff}
+dialog.k::backdrop{background:rgba(10,14,20,.6)}
+.k-in{padding:1.5rem}.k-in h2{font-size:1.35rem;margin:0 0 .5rem;line-height:1.2}.k-in p{margin:0 0 1rem;font-size:1rem}
+.k-in pre{white-space:pre-wrap;font:inherit;background:#e2f5d9;border-radius:12px 12px 2px 12px;padding:1rem;margin:0 0 1rem}
+.k-in button{font:inherit;font-weight:700;background:#1b1b1f;color:#fff;border:0;border-radius:8px;padding:.75rem 1.25rem;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--k-focus,#1F3FBF);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<dialog class="k" id="kd" aria-labelledby="kt"><div class="k-in"><h2 id="kt"></h2><p id="kp"></p><pre id="km"></pre><button type="button" id="kc"></button></div></dialog>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function preview(msg,en){$('#kt').textContent=en?'This is the message you would receive':'Ecco il messaggio che ricevereste';
+$('#kp').textContent=en?'This is a demo, so nothing has been sent.':'Questa è una demo: non è stato inviato nulla.';$('#km').textContent=msg;$('#kc').textContent=en?'Close':'Chiudi';$('#kd').showModal()}
+$('#kc').onclick=()=>$('#kd').close();
+const iso=d=>new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const plus=n=>{const d=new Date();d.setDate(d.getDate()+n);return d};
+const itDate=s=>new Date(s+'T12:00').toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'});
+</script>
+<script>
+const P={brioche:['Brioche','brioche'],mignon:['Mignon','brioche mignon'],focaccia:['Focaccia','focaccia'],pizza:['Pizza','trancio di pizza'],biscotto:['Biscotto','biscotto'],panino:['Panino','panino']};let T=[];
+const ic=k=>`<svg aria-hidden="true"><use href="#${k}"/></svg>`;
+$('#picks').innerHTML=Object.keys(P).map(k=>`<button type="button" data-k="${k}" aria-label="Aggiungi ${P[k][1]}">${ic(k)}${P[k][0]}</button>`).join('');
+function draw(){if(!T.length)$('#tray').innerHTML='<p>Il vassoio è vuoto. Tocca una brioche per cominciare.</p>'}
+function add(k){if(T.length>=12){preview('Per vassoi con più di 12 pezzi conviene chiamare: 0382 525440');return}if(!T.length)$('#tray').innerHTML='';T.push(k);$('#tray').insertAdjacentHTML('beforeend',ic(k))}
+$('#picks').onclick=e=>{const b=e.target.closest('button');b&&add(b.dataset.k)};$('#clear').onclick=()=>{T=[];draw()};
+$('#go').onclick=()=>{if(!T.length){$('#tray p').textContent='Prima aggiungi almeno una cosa al vassoio.';return}const c={};T.forEach(k=>c[k]=(c[k]||0)+1);preview('Ciao Bar Billà! Vorrei prenotare per domani alle '+$('#t').value+':\n'+Object.entries(c).map(([k,n])=>n+' x '+P[k][1]).join('\n')+'\nGrazie!')};
+['brioche','brioche','mignon','focaccia','biscotto'].forEach(add);
+</script></body></html>

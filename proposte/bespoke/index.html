@@ -1,0 +1,66 @@
+<!doctype html><html lang="it"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Bespoke, parrucchieri a Pavia | Demo</title><meta name="description" content="Demo di sito per Bespoke, salone di parrucchieri in viale Bligny a Pavia.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#E9E4F0;--ink:#211A3D;--chalk:#C2255C;--soft:#D3CAE3;--hair:#7A3F1D;--k-bg:#211A3D;--k-focus:#C2255C}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:400 1.0625rem/1.55 "Bricolage Grotesque",sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-stretch:75%;font-weight:700;line-height:.95;letter-spacing:-.02em;margin:0}.w{padding-inline:clamp(1rem,5vw,5rem)}
+.hero{position:relative;height:min(900px,94svh);min-height:640px;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+header{position:absolute;inset:0 0 auto;z-index:2;display:flex;justify-content:space-between;align-items:center;padding-block:1.1rem;pointer-events:none}header a{pointer-events:auto;color:#fff;text-decoration:none;font-weight:700;background:var(--ink);padding:.6rem 1.1rem;border-radius:4px}header .logo{font-size:1.4rem;font-stretch:75%}
+.say{position:absolute;left:0;right:0;bottom:0;z-index:2;display:grid;grid-template-columns:1fr auto;gap:1.5rem 3rem;align-items:end;padding-bottom:2rem;pointer-events:none}.say>*{pointer-events:auto}
+h1{font-size:clamp(3.4rem,10.5vw,10rem);pointer-events:none!important}
+.desk{background:#fff;padding:1.25rem;border-radius:4px;width:min(100%,21rem);display:grid;gap:1rem}.desk p{margin:0;font-weight:600}
+.sw{display:flex;gap:.5rem}.sw button{width:46px;height:46px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px var(--soft);cursor:pointer}.sw button[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+label{font-weight:600;display:grid;gap:.4rem}input[type=range]{width:100%;accent-color:var(--chalk);height:32px}
+.btn{display:block;text-align:center;font:700 1.05rem "Bricolage Grotesque";background:var(--chalk);color:#fff;border:0;border-radius:4px;padding:.85rem 1.3rem;cursor:pointer;text-decoration:none;min-height:48px}
+.serv{background:var(--ink);color:#fff;padding-block:clamp(3.5rem,8vw,7rem)}.serv h2{font-size:clamp(2.4rem,6vw,5.5rem);max-width:13ch;margin-bottom:3rem}
+details{border-top:2px dashed #ffffff66}details:last-child{border-bottom:2px dashed #ffffff66}summary{font-size:clamp(1.8rem,3.6vw,3.2rem);font-stretch:75%;font-weight:700;padding:1rem 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between}summary::-webkit-details-marker{display:none}summary:after{content:"+";font-weight:300}details[open] summary:after{content:"–"}details p{max-width:62ch;margin:0 0 1.5rem;font-size:1.15rem}
+.who{display:grid;grid-template-columns:7fr 5fr;gap:clamp(2rem,6vw,6rem);padding-block:clamp(3.5rem,8vw,7rem)}.who h2{font-size:clamp(2.2rem,4.8vw,4.4rem)}.who p{font-size:1.15rem;max-width:46ch}
+.book{background:var(--soft);padding-block:clamp(3.5rem,8vw,7rem)}.book h2{font-size:clamp(2.2rem,4.8vw,4.4rem)}.book h3{font-size:1.4rem;margin:2rem 0 .75rem;letter-spacing:0}
+.ch{display:flex;flex-wrap:wrap;gap:.5rem}.ch button{font:600 1rem "Bricolage Grotesque";background:#fff;color:var(--ink);border:0;border-radius:4px;padding:.7rem 1rem;cursor:pointer;min-height:48px}.ch button[aria-pressed=true]{background:var(--ink);color:#fff}.ch button:disabled{background:none;color:#5b5376;text-decoration:line-through;cursor:not-allowed}.book .btn{margin-top:2rem;min-width:16rem}
+footer{padding-block:3rem;display:flex;flex-wrap:wrap;gap:1rem 3rem;font-size:1.1rem}footer a{color:var(--chalk);font-weight:700}
+@media(max-width:820px){.say{grid-template-columns:1fr;gap:1rem;padding-bottom:1rem}.desk{width:100%;gap:.7rem;padding:1rem}.who{grid-template-columns:1fr}h1{font-size:clamp(3rem,15vw,5rem)}}
+</style></head><body><aside class="k-strip" aria-label="Informazioni sulla demo"><span>Demo gratuita preparata per Bespoke. Non è il sito ufficiale.</span><a href="https://smartroutinestudio.github.io/">Realizzata da SmartRoutine Studio</a></aside>
+<main><section class="hero"><canvas id="c" aria-hidden="true"></canvas><header class="w"><a class="logo" href="#">Bespoke</a><a href="tel:+390382304675">0382 304675</a></header>
+<div class="say w"><h1>Tagliato su di te.</h1><div class="desk"><p>Pettina, accorcia, cambia colore.</p><div class="sw" id="sw" role="group" aria-label="Colore"></div><label for="len">Lunghezza<input type="range" id="len" min="22" max="78" value="62"></label><a class="btn" href="#prenota" id="look">Prenota questo look</a></div></div></section>
+<section class="serv"><div class="w"><h2>Ogni testa ha le sue misure.</h2><details open><summary>Taglio</summary><p>Tagli lunghi e corti, personalizzati per donna e per uomo, con tecniche sempre aggiornate.</p></details><details><summary>Piega</summary><p>Acconciature per tutte le occasioni: feste, cerimonie o un giorno qualunque in cui vuoi sentirti bene.</p></details><details><summary>Colore</summary><p>Colori, riflessi e colpi di sole, scelti insieme prima di cominciare.</p></details><details><summary>Trattamenti</summary><p>Trattamenti e maschere per la cura del capello.</p></details></div></section>
+<section class="who w"><h2>Lisa e il suo salone, in viale Bligny dal 2015.</h2><div><p>Un ambiente moderno e accogliente, uno staff che si forma di continuo e prodotti professionali Nashi Argan e TIGI, disponibili anche da portare a casa.</p><p><b>4,9 su 5 su Google</b>, con 83 recensioni (dicembre 2026).</p></div></section>
+<section class="book" id="prenota"><div class="w"><h2>Prenota il tuo posto</h2><h3>Cosa facciamo?</h3><div class="ch" id="s"></div><h3>Che giorno?</h3><div class="ch" id="d"></div><h3>A che ora?</h3><div class="ch" id="h"></div><button class="btn" id="go">Richiedi l’appuntamento</button></div></section></main>
+<footer class="w"><span>Viale Bligny 7, Pavia</span><span>Da martedì a sabato, 9:00–19:00</span><a href="tel:+390382304675">0382 304675</a><a href="https://www.google.com/maps/search/?api=1&query=Bespoke+Viale+Bligny+7+Pavia" rel="noopener">Apri le indicazioni</a></footer>
+<style>
+.k-strip{position:relative;z-index:50;background:var(--k-bg,#222);color:var(--k-fg,#fff);font-size:.875rem;line-height:1.4;padding:.6rem clamp(1rem,4vw,3rem);display:flex;gap:.25rem 1.25rem;flex-wrap:wrap;justify-content:space-between}
+.k-strip a{color:inherit;text-underline-offset:3px}
+dialog.k{border:0;padding:0;border-radius:14px;max-width:min(30rem,calc(100vw - 2rem));color:#1b1b1f;background:#fff}
+dialog.k::backdrop{background:rgba(10,14,20,.6)}
+.k-in{padding:1.5rem}.k-in h2{font-size:1.35rem;margin:0 0 .5rem;line-height:1.2}.k-in p{margin:0 0 1rem;font-size:1rem}
+.k-in pre{white-space:pre-wrap;font:inherit;background:#e2f5d9;border-radius:12px 12px 2px 12px;padding:1rem;margin:0 0 1rem}
+.k-in button{font:inherit;font-weight:700;background:#1b1b1f;color:#fff;border:0;border-radius:8px;padding:.75rem 1.25rem;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--k-focus,#1F3FBF);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<dialog class="k" id="kd" aria-labelledby="kt"><div class="k-in"><h2 id="kt"></h2><p id="kp"></p><pre id="km"></pre><button type="button" id="kc"></button></div></dialog>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function preview(msg,en){$('#kt').textContent=en?'This is the message you would receive':'Ecco il messaggio che ricevereste';
+$('#kp').textContent=en?'This is a demo, so nothing has been sent.':'Questa è una demo: non è stato inviato nulla.';$('#km').textContent=msg;$('#kc').textContent=en?'Close':'Chiudi';$('#kd').showModal()}
+$('#kc').onclick=()=>$('#kd').close();
+const iso=d=>new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const plus=n=>{const d=new Date();d.setDate(d.getDate()+n);return d};
+const itDate=s=>new Date(s+'T12:00').toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'});
+</script>
+<script>
+const C=[['Castano',[92,52,30]],['Rame',[186,82,34]],['Biondo miele',[214,164,88]],['Nero',[34,26,40]],['Rosa',[214,92,140]]];let col=1,now=[...C[1][1]],len=.62,cl=.62,used=false;
+$('#sw').innerHTML=C.map((c,i)=>`<button style="background:rgb(${c[1]})" aria-label="${c[0]}" title="${c[0]}" data-i="${i}"></button>`).join('');const mark=()=>$$('#sw button').forEach((b,i)=>b.setAttribute('aria-pressed',i==col));mark();
+$('#sw').onclick=e=>{if(e.target.dataset.i){col=+e.target.dataset.i;used=true;mark();calm&&still()}};$('#len').oninput=e=>{len=e.target.value/100;used=true;calm&&still()};
+const c=$('#c'),x=c.getContext('2d');let W,H,D,S=[],m={x:-999,y:0,vx:0};
+function size(){D=Math.min(devicePixelRatio,2);W=c.clientWidth;H=c.clientHeight;c.width=W*D;c.height=H*D;const n=Math.min(420,W/3.1|0);S=Array.from({length:n},(_,i)=>({x:(i+.5)/n*W+(Math.random()-.5)*7,o:0,v:0,p:Math.random()*6,l:.93+Math.random()*.1,w:2.5+Math.random()*5,s:Math.random()}));calm&&still()}
+function still(){now=[...C[col][1]];cl=len;draw(0)}
+function draw(t){now=now.map((v,i)=>v+(C[col][1][i]-v)*.07);cl+=(len-cl)*.09;x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,W,H);x.lineCap='round';
+for(const s of S){const d=s.x+s.o*.6-m.x,f=Math.exp(-d*d/9000);s.v+=(m.vx*f*.55-s.o*.022);s.v*=.9;s.o+=s.v;const y=H*cl*s.l*(W<820?.74:1),k=.72+s.s*.5,wave=calm?0:Math.sin(t*.0009+s.p+s.x*.006)*9;x.strokeStyle=`rgb(${now.map(v=>Math.min(255,v*k+(s.s>.9?26:0))|0)})`;x.lineWidth=s.w;x.beginPath();x.moveTo(s.x,-10);x.bezierCurveTo(s.x,y*.35,s.x+s.o*.5+wave*.4,y*.65,s.x+s.o+wave,y);x.stroke()}m.vx*=.8}
+c.parentElement.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),X=e.clientX-r.left;if(m.x>-900)m.vx=Math.max(-26,Math.min(26,X-m.x));m.x=X});
+addEventListener('resize',size);size();if(!calm)(function l(t){if(scrollY<innerHeight)draw(t);requestAnimationFrame(l)})(0);
+const st={s:'Taglio',d:null,h:'10:00'};const group=(id,arr)=>{$('#'+id).innerHTML=arr.map(a=>`<button data-v="${a.v}" ${a.off?'disabled':''} aria-pressed="${st[id]==a.v}">${a.t}</button>`).join('');$('#'+id).onclick=e=>{const b=e.target.closest('button');if(b&&!b.disabled){st[id]=b.dataset.v;$$('button',$('#'+id)).forEach(q=>q.setAttribute('aria-pressed',q==b))}}};
+group('s',['Taglio','Piega','Colore','Trattamento'].map(v=>({v,t:v})));const fest=d=>['12-25','12-26','01-01','01-06'].includes(iso(d).slice(5));const days=Array.from({length:8},(_,i)=>plus(i+1)).map(d=>({v:iso(d),t:d.toLocaleDateString('it-IT',{weekday:'short',day:'numeric',month:'short'})+([0,1].includes(d.getDay())||fest(d)?', chiuso':''),off:[0,1].includes(d.getDay())||fest(d)}));st.d=days.find(d=>!d.off).v;group('d',days);group('h',['9:00','10:00','11:00','12:00','14:00','15:00','16:00','17:00','18:00'].map(v=>({v,t:v})));
+$('#go').onclick=()=>preview(`Ciao Bespoke! Vorrei un appuntamento per ${st.s.toLowerCase()}, ${itDate(st.d)} alle ${st.h}.`+(used?`\nIl look che ho in mente: ${C[col][0].toLowerCase()}, ${len<.4?'corto':len<.6?'medio':'lungo'}.`:''));
+</script></body></html>

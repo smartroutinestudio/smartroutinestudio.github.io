@@ -10,20 +10,20 @@ SmartRoutine-Studio/
 ├── mockup.html             # Placeholder for the future mockup generator
 ├── apps-script/            # Google Apps Script: Sheet log + HTML notification email
 ├── README.md               # Documentation & setup guide
-├── siti-web-pavia/, prenotazioni-online/, automazioni-ia/ # Service landing pages (header/footer copied from index.html)
+├── chatbot-ia/, prenotazioni-online/, siti-web-pavia/, automazioni-ia/, demo/, come-lavoriamo/, chi-siamo/, contatti/ # Pages (generated from one template; header, menu and footer are identical)
 ├── sitemap.xml, robots.txt # SEO files
 ├── googlebd27586b52e1dbe7.html # Google Search Console ownership file, do not delete
 ├── assets/
 │   ├── logo.svg            # Logo
 │   ├── favicon.svg         # Favicon
 │   ├── og-image.png        # Social preview image
-│   └── farouk-elghazi.jpg  # Portrait used in the "Chi sono" section
+│   └── avatar.svg          # Team mascot used in "Chi siamo"
 ├── css/
 │   └── style.css           # Design system, components, layout and responsive rules
 └── js/
     ├── config.js           # Central editable configuration object
     ├── form.js             # Contact form validation & submission
-    ├── demo.js             # Interactive booking demo
+    ├── demo.js             # Interactive chatbot and automation demos
     ├── mockup.js           # Placeholder page script
     └── main.js             # UI interactions, mobile menu, GoatCounter loader, WhatsApp links
 ```

@@ -6,6 +6,7 @@ window.SR_CONFIG = {
   brandName: "SmartRoutine Studio",
   tagline: "Strumenti digitali su misura, automazioni di processi e integrazioni IA pratiche per attività locali.",
   contactEmail: "elghazifarouk112@gmail.com",
+  emailSubject: "Richiesta demo gratuita",
   whatsappNumber: "+393281016993",
   whatsappDefaultMessage: "Ciao SmartRoutine Studio! Vorrei discutere un problema nella mia attività e valutare una soluzione praticabile.",
 

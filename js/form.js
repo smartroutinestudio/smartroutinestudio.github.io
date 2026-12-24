@@ -12,7 +12,7 @@
   const COOLDOWN_MS = Number(formConfig.submitCooldownMs) || 30000;
   const MIN_FILL_MS = 3000;
   const REQUEST_TIMEOUT_MS = 20000;
-  const MIN_DESCRIPTION = 200;
+  let MIN_DESCRIPTION = 200;
   const FIELDS = [
     "name", "business", "email", "phone", "website", "service_interest", "preferred_time", "problem_description"
   ];
@@ -347,6 +347,9 @@
     if (!elements || !elements.submitButton) return;
 
     formShownAt = Date.now();
+    const area = elements.form.elements.namedItem("problem_description");
+    const min = area ? parseInt(area.dataset.min, 10) : NaN;
+    if (min > 0) MIN_DESCRIPTION = min;
     setupDescriptionMeter(elements.form);
     elements.form.addEventListener("submit", event => {
       handleSubmit(event, elements);

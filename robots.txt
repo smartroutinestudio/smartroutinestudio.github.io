@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /mockup.html
+
+Sitemap: https://smartroutinestudio.github.io/sitemap.xml
